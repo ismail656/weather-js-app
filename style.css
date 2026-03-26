@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:wght@300;700&display=swap');
+
+* {
+  font-family: 'SN Pro', sans-serif;
+  
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+.vidBg{
+    height: 1050px;
+    width: 100%;
+    position: absolute;
+    z-index: -1;
+    object-fit: cover;
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100%;
+}
+
+.subDiv {
+    /* border: black solid 5px; */
+    text-align: center;
+}
+
+.searchbar{
+    margin-top: 10px;
+    width: 300px;
+    background:#e8e8ec;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius:200px;
+
+}
+input{
+    height: 25px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    padding: 10px;
+}
+
+button{
+    padding: 15px 30px;
+    border: none;
+    background-color: rgb(37, 201, 238);
+    border-radius: 200px;
+    cursor:pointer 
+}
+
+.hourlyTable, .dailyTable {
+    font-size: 25px;
+    /* background-color: blueviolet; */
+    
+}
+
+.hourlyTable td, .dailyTable td {
+    padding: 10px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <video  src="videos/default.mp4" class="vidBg" id="vidBg" autoplay loop muted></video>
+    <div class="container">
+        <div class="subDiv">
+            <div class="searchbar">
+                <input type="text" placeholder="City Name" id="cityCountryName">
+                <button  onclick="getData()"><img src="icons/search_3838824.png" alt="search"
+                        style="width:20px; height:20px;"></button>
+            </div>
+            <h2 id="cityTitle" style="font-size:40px;">City Name</h2>
+            <p style="font-size: 100px;margin: 0;" id="currentTemp"></p>
+            <img style="width:80px; height:80px; visibility: hidden;" id="tempIcon">
+        </div>
+        <div class="subDiv">
+            <h1>Hourly</h1>
+            <table class="hourlyTable">
+                <tr id="hourlyTimeRow"></tr>
+                <tr id="hourlyTempRow"></tr>
+                <tr id="hourlyIconRow"></tr>
+            </table>
+        </div>
+        <div class="subDiv">
+            <h1>Daily</h1>
+            <table class="dailyTable">
+                <tr id="dailyTimeRow"></tr>
+                <tr id="dailyTempRow"></tr>
+                <tr id="dailyIconRow"></tr>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
